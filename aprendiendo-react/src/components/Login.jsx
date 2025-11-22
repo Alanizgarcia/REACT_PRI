@@ -1,0 +1,11 @@
+import React from 'react'
+
+function Login() {
+  return (
+    <div>
+      <p>Por favor, inicia sesión</p>
+    </div>
+  )
+}
+
+export default Login
